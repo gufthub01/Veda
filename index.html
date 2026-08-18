@@ -1,0 +1,39 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Veda AI Companion</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+  <div id="canvas-container"></div>
+
+  <div class="app-viewport">
+    <header class="app-header">
+      <div class="avatar-status">
+        <span class="status-dot"></span>
+        <h1>VEDA AI</h1>
+      </div>
+      <button onclick="toggleVoice()" id="voice-btn" class="header-btn">🔊 Voice On</button>
+    </header>
+
+    <main id="chat-box" class="chat-box">
+      <div class="message bot">Namaskar! Moi Veda. Apunak keneidore xohay koribo paro?</div>
+    </main>
+    
+    <footer class="input-container">
+      <input type="text" id="user-input" placeholder="Veda-k kiba xudhok..." onkeypress="handleKeyPress(event)">
+      <button onclick="sendMessage()" id="send-btn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="white">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+        </svg>
+      </button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
