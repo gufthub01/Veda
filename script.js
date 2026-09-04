@@ -1,5 +1,5 @@
 // Mistral API Key (gsk_... ba mistral key to iat quotation mark-or majot bohawok)
-const API_KEY = "3hatUswsmup46VhDwob80cMcsUB5l8tO"; 
+const API_KEY = "Ud6cjwlzMuo1gU5LOioJNsaCENwBRTaL"; 
 let voiceEnabled = true;
 
 // 1. THREE.JS 3D CANVAS (BACKGROUND)
